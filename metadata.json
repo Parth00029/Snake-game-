@@ -1,0 +1,6 @@
+{
+  "name": "Endless Snake",
+  "description": "Modern Nokia-inspired Endless Snake game with 3 modes, 8 arena shapes, 100 unique snakes, 100 edible foods, 5 themes, daily rewards, missions, and offline persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

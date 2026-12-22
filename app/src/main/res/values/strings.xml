@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Endless Snake</string>
+    <string name="tagline">RETRO ARCADE REBORN</string>
+    <string name="action_play">Play Game</string>
+    <string name="action_mode">Game Mode</string>
+    <string name="action_snakes">Snakes</string>
+    <string name="action_foods">Foods</string>
+    <string name="action_themes">Themes</string>
+    <string name="action_rewards">Daily Rewards</string>
+    <string name="action_missions">Missions</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_restart">Play Again</string>
+    <string name="action_main_menu">Main Menu</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_back">Back</string>
+    <string name="action_claim">Claim</string>
+    <string name="action_equip">Select</string>
+    <string name="action_selected">Selected</string>
+    <string name="action_unlock">Unlock</string>
+    <string name="action_preview">Preview</string>
+    <string name="game_over_title">Game Over</string>
+    <string name="paused_title">Paused</string>
+    <string name="label_score">Score</string>
+    <string name="label_best">Best</string>
+    <string name="label_coins">Coins</string>
+    <string name="label_coins_earned">Coins Earned</string>
+    <string name="label_level">Level</string>
+    <string name="new_best_badge">NEW BEST!</string>
+    <string name="cd_snake_preview">Snake preview</string>
+    <string name="cd_food_preview">Food item preview</string>
+    <string name="cd_move_up">Move up</string>
+    <string name="cd_move_down">Move down</string>
+    <string name="cd_move_left">Move left</string>
+    <string name="cd_move_right">Move right</string>
+</resources>
